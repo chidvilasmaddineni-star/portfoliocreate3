@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BMW Luxury Showroom</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #0a0a0a;
+  color: white;
+}
+
+/* NAVBAR */
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 50px;
+  background: rgba(0,0,0,0.8);
+}
+
+header h1 {
+  color: #00aaff;
+}
+
+nav a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #00aaff;
+}
+
+/* HERO */
+.hero {
+  height: 90vh;
+  background: url('https://images.unsplash.com/photo-1555215695-3004980ad54e') no-repeat center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 50px;
+  background: rgba(0,0,0,0.6);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* SECTION */
+section {
+  padding: 50px;
+  text-align: center;
+}
+
+.cars {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.card {
+  background: #111;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 15px;
+  width: 300px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.price {
+  color: #00aaff;
+  font-size: 20px;
+}
+
+button {
+  margin-top: 10px;
+  padding: 10px;
+  border: none;
+  background: #00aaff;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+button:hover {
+  background: #0077cc;
+}
+
+/* CONTACT */
+.contact input, .contact textarea {
+  width: 80%;
+  padding: 10px;
+  margin: 10px;
+  border-radius: 5px;
+  border: none;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #000;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>BMW Showroom</h1>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#cars">Cars</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h2>Experience Luxury Driving</h2>
+</div>
+
+<section id="cars">
+  <h2>Our Premium Cars</h2>
+
+  <div class="cars">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1619767886558-efdc259cde1a">
+      <h3>BMW M4</h3>
+      <p class="price">₹1.50 Cr</p>
+      <button onclick="buyCar('BMW M4')">Buy Now</button>
+      <button onclick="testDrive('BMW M4')">Test Drive</button>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1580273916550-e323be2ae537">
+      <h3>BMW X5</h3>
+      <p class="price">₹95 Lakh</p>
+      <button onclick="buyCar('BMW X5')">Buy Now</button>
+      <button onclick="testDrive('BMW X5')">Test Drive</button>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1603386329225-868f9b1ee6c1">
+      <h3>BMW i7</h3>
+      <p class="price">₹2.00 Cr</p>
+      <button onclick="buyCar('BMW i7')">Buy Now</button>
+      <button onclick="testDrive('BMW i7')">Test Drive</button>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Us 9014540146</h2>
+
+  <div class="contact">
+    <input type="text" placeholder="Your Name"><br>
+    <input type="email" placeholder="Email"><br>
+    <textarea placeholder="Message"></textarea><br>
+    <button>Send</button>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 BMW Luxury Showroom</p>
+</footer>
+
+<script>
+function buyCar(car) {
+  alert("You selected to buy " + car + ". Our team will contact you.");
+}
+
+function testDrive(car) {
+  alert("Test drive booked for " + car + ".");
+}
+</script>
+
+</body>
+</html>
